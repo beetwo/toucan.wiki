@@ -1,4 +1,4 @@
 This is the beginning
 
-[current features](./currentFeatures.md)
+[current features](./currentFeatures)
 
